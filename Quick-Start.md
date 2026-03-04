@@ -55,4 +55,4 @@ cameradar --targets 192.168.100.0/24
 ## Next reading
 
 - [[Configuration reference]]
-- [[Troubleshooting]]
+- [[Troubleshooting & FAQ]]
