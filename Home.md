@@ -30,8 +30,7 @@ Use this wiki as a short operational companion to the repository docs.
 ### Troubleshooting
 
 - [Debug mode](https://github.com/Ullaakut/cameradar/blob/master/README.md#options)
-- [[Troubleshooting]]
-- [[FAQ]]
+- [[Troubleshooting & FAQ]]
 
 ### Contributing
 
