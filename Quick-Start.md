@@ -1,6 +1,11 @@
 ## Prerequisites
 
-- One of: Docker, Go 1.25+, or a pre-compiled release binary
+- One of
+    - Docker with no additional dependencies
+    - Go 1.25+, or a pre-compiled release binary
+        - In that case, you must also have a local installation of
+            - `nmap` to run the default scanner
+            - `libpcap` and `masscan` for the masscan scanner
 - Network access to authorized targets
 
 ## Fastest run (Docker)
