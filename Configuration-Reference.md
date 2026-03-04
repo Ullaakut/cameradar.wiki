@@ -3,6 +3,8 @@
 This page is the complete configuration reference for Cameradar.
 It covers all CLI flags and their matching environment variables.
 
+## Flags
+
 ### `TARGETS` / `--targets` / `-t`
 
 This variable is required.
