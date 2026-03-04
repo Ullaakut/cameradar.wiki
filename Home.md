@@ -32,12 +32,6 @@ Use this wiki as a short operational companion to the repository docs.
 - [Debug mode](https://github.com/Ullaakut/cameradar/blob/master/README.md#options)
 - [[Troubleshooting & FAQ]]
 
-### Contributing
-
-- [[Development workflow]]
-- [[Testing and quality checks]]
-- [Architecture overview](https://github.com/Ullaakut/cameradar/tree/master/internal)
-
 ## Core repository docs
 
 - [README](https://github.com/Ullaakut/cameradar/blob/master/README.md)
