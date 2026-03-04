@@ -6,34 +6,34 @@ Use this wiki as a short operational companion to the repository docs.
 
 ## Browse docs
 
-### 🚀 Get started
+### Get started
 
 - [[Quick start]]
 - [Installation](https://github.com/Ullaakut/cameradar/blob/master/README.md#install-the-binary)
 
-### 📖 Guides
+### Guides
 
 - [Basic example](https://github.com/Ullaakut/cameradar/blob/master/README.md#examples)
 - [Using custom dictionaries](https://github.com/Ullaakut/cameradar/blob/master/README.md#configuration)
 - [Attack without discovery](https://github.com/Ullaakut/cameradar/blob/master/README.md#skip-discovery-with---skip-scan)
 
-### ⚙️ Configuration
+### Configuration
 
 - [[Configuration reference]]
 - [CLI flags](https://github.com/Ullaakut/cameradar/blob/master/README.md#options)
 - [Environment variables](https://github.com/Ullaakut/cameradar/blob/master/README.md#environment-variables)
 
-#### 📚 Reference
+#### Reference
 
 - [CLI reference](https://github.com/Ullaakut/cameradar/blob/master/README.md#options)
 
-### 🛠 Troubleshooting
+### Troubleshooting
 
 - [Debug mode](https://github.com/Ullaakut/cameradar/blob/master/README.md#options)
 - [[Troubleshooting]]
 - [[FAQ]]
 
-### 🤝 Contributing
+### Contributing
 
 - [[Development workflow]]
 - [[Testing and quality checks]]
